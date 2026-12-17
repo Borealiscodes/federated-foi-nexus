@@ -1,0 +1,17 @@
+# Enforce LF line endings for cross-platform determinism (Termux / Linux / macOS)
+* text=auto eol=lf
+
+# Quarantine binary documents inside corpus/pdfs/ and disable line-by-line delta diffing
+corpus/pdfs/*.pdf binary
+corpus/pdfs/*.png binary
+corpus/pdfs/*.jpg binary
+corpus/pdfs/*.jpeg binary
+*.pdf binary
+
+# Explicitly mark structured metadata and scripts as UTF-8 text
+*.md text
+*.yaml text
+*.yml text
+*.json text
+*.py text
+*.sh text eol=lf
