@@ -76,6 +76,19 @@ python3 tools/build_index.py
 
 ---
 
+## 7. Data Protection & Privacy Acts: Wide Variance, GDPR’s Reach, and Non-EU Pushback Even in Torture Cases
+
+Alongside general Freedom of Information statutes, survivors and researchers frequently invoke data-protection laws—specifically **Subject Access Requests (SARs)**—to obtain personal records held by state agencies, intelligence services, or transnational contractors. In practice, privacy regimes vary dramatically across jurisdictions, creating a parallel layer of fragmentation:
+
+* **Wide Statutory Variance Across Jurisdictions:**
+  * **Comprehensive Rights-Based Regimes:** The European Union’s **General Data Protection Regulation (GDPR, Regulation (EU) 2016/679, Article 15)** grants data subjects a robust, enforceable right to obtain confirmation of processing, copies of personal data, and recipients—backed by independent Data Protection Authorities (DPAs) and extraterritorial scope under **Article 3** (covering non-EU controllers offering goods/services to or monitoring individuals within the EU/EEA).
+  * **Narrow, Public-Sector, or Fragmented Regimes:** By contrast, laws such as the U.S. **Privacy Act of 1974** (`5 U.S.C. § 552a`) restrict statutory access rights strictly to U.S. citizens and lawful permanent residents, while many other jurisdictions (such as India’s *Digital Personal Data Protection Act, 2023* or Canada’s *Privacy Act*) contain broad national-security, law-enforcement, or sovereign-immunity carve-outs that shield state records from individual inspection.
+* **How Non-EU Governments and Entities Interpret GDPR—Even in Torture Cases:**
+  * **Sovereign Immunity & Jurisdictional Refusal:** When survivors submit GDPR Article 15 SARs to non-EU government ministries, courts, or state agencies (for example, U.S. state judicial bodies or foreign security agencies), those entities routinely ignore the requests or assert **sovereign immunity** and lack of territorial jurisdiction—arguing that an EU regulation cannot bind a non-EU sovereign organ acting within its own domestic territory.
+  * **Weaponization of Law-Enforcement & National-Security Carve-Outs:** Even where EU-nexus entities or cross-border data transfers are involved, controllers frequently invoke **GDPR Article 23** (restrictions for national security, defense, public security, or judicial independence) or domestic law-enforcement exemptions to withhold records.
+  * **Failure to Harmonize with Jus Cogens & UNCAT:** Crucially, non-EU authorities and administrative bodies rarely read GDPR Article 15 alongside **peremptory norms (*jus cogens*) prohibiting torture** or **UNCAT Articles 12–14** (*Right to Truth and Redress*). Rather than treating survivor access to detention, surveillance, or judicial records as a mandatory human-rights obligation, non-EU entities treat GDPR notices as inapplicable foreign paperwork—leaving survivors caught between domestic FOI residency gates on one side and sovereign-immunity refusals on the other.
+
+
 ## License & Provenance
 
 * **Code & Indexing Scripts:** MIT License  
