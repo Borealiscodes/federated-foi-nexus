@@ -1,0 +1,19 @@
+# Compiled local SQLite FTS5 search indexes (rebuilt deterministically via tools/build_index.py)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Off-repo private co-filer keys & encrypted age/PGP identities (never commit)
+*.age
+*.gpg
+*.pem
+*.key
+.env
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
