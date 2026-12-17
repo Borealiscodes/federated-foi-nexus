@@ -1,0 +1,30 @@
+{
+  "manifest_id": "EXAMPLE-CA-US-MIRROR-01",
+  "jurisdiction_iso": "CA",
+  "agency": "Canada Border Services Agency (CBSA) / Global Affairs Canada",
+  "statute": {
+    "name": "Access to Information Act",
+    "citation": "R.S.C., 1985, c. A-1, s. 4",
+    "deadline_days": 30
+  },
+  "standing_tier": "residency_or_citizenship_gated",
+  "status": "unestablished_gap",
+  "exemptions_invoked": [
+    "lack_of_standing"
+  ],
+  "human_rights_nexus": [
+    "UN_HRC_RES_9_11_RIGHT_TO_TRUTH",
+    "UNCAT_ART_12_14_INVESTIGATION_REDRESS",
+    "UNGA_RES_53_144_HRD_DECLARATION"
+  ],
+  "mirror_links": [
+    "EXAMPLE-US-DOS-MIRROR-01"
+  ],
+  "notes": "Specimen entry demonstrating how residency barriers under s. 4 ATIA obstruct direct survivor access after unlawful detainment, requiring bilateral FOIA mirroring and domestic co-filer routing.",
+  "artifacts": {
+    "transcript_path": "transcripts/README.md",
+    "corpus_pdf_path": "corpus/pdfs/.gitkeep",
+    "external_doi_or_url": "https://github.com",
+    "sha256": "UNESTABLISHED"
+  }
+}
