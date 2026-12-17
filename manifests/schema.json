@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org",
+  "$id": "https://github.com",
+  "title": "Federated FOI Nexus Request & Mirror Manifest (v0.1.0)",
+  "type": "object",
+  "required": [
+    "manifest_id",
+    "jurisdiction_iso",
+    "agency",
+    "statute",
+    "standing_tier",
+    "status",
+    "human_rights_nexus"
+  ],
+  "properties": {
+    "manifest_id": {
+      "type": "string",
+      "description": "Unique slug (e.g., US-DOS-2026-0406 or CA-ATIA-DETENTION-01)"
+    },
+    "jurisdiction_iso": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code (e.g., US, CA, NZ, KR, IE, IS, IN)"
+    },
+    "agency": {
+      "type": "string",
+      "description": "Target public authority or oversight council"
+    },
+    "statute": {
+      "type": "object",
+      "required": ["name", "citation", "deadline_days"],
+      "properties": {
+        "name": { "type": "string" },
+        "citation": { "type": "string" },
+        "deadline_days": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "standing_tier": {
+      "type": "string",
+      "enum": [
+        "open_universal",
+        "residency_or_citizenship_gated",
+        "eu_gdpr_article_15",
+        "proactive_disclosure_only"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "drafted",
+        "filed",
+        "constructive_denial",
+        "exempted_withheld",
+        "appealed",
+        "partially_disclosed",
+        "disclosed",
+        "unestablished_gap"
+      ]
+    },
+    "exemptions_invoked": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "none",
+          "national_security",
+          "deliberative_process",
+          "corporate_trade_secret",
+          "personal_privacy",
+          "law_enforcement_or_judicial",
+          "sovereign_immunity_refusal",
+          "lack_of_standing"
+        ]
+      }
+    },
+    "human_rights_nexus": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "UN_HRC_RES_9_11_RIGHT_TO_TRUTH",
+          "UNCAT_ART_12_14_INVESTIGATION_REDRESS",
+          "UNGA_RES_53_144_HRD_DECLARATION",
+          "GDPR_ART_15_ACCESS_RIGHT"
+        ]
+      }
+    },
+    "mirror_links": {
+      "type": "array",
+      "description": "Cross-border manifest_ids tracking parallel mirror requests",
+      "items": { "type": "string" }
+    },
+    "artifacts": {
+      "type": "object",
+      "properties": {
+        "transcript_path": { "type": "string" },
+        "corpus_pdf_path": { "type": "string" },
+        "external_doi_or_url": { "type": "string" },
+        "sha256": { "type": "string" }
+      }
+    }
+  }
+}
