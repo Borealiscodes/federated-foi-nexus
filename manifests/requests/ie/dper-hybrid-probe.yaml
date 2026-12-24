@@ -1,0 +1,23 @@
+slug: dper-hybrid-probe-2026-12
+jurisdiction: IE
+authority: "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation (DPER)"
+endpoint: "foi@per.gov.ie"
+standing: "open_standing"
+statutes:
+  - "Freedom of Information Act 2014 (ss. 12, 13, 17(4))"
+  - "Protected Disclosures Act 2014 (ss. 18, 21(1))"
+  - "Disability Act 2005 (s. 26)"
+linked_references:
+  - "OPDC-2026-152"
+  - "PID 1551608/25"
+oversight_ccs:
+  - "hrc-sr-truth@un.org"
+  - "hrc-sr-torture@un.org"
+  - "hrc-sr-disability@un.org"
+  - "reprisals@ohchr.org"
+  - "legal@ihrec.ie"
+  - "contact@ipo.gov.ie"
+attachments_count: 0
+tracks:
+  - "Track 1: Section 8 JSON/API Schemas & Public Service Data Strategy 2030"
+  - "Track 2: Internal Records & Routing Logs on Unanswered 10 August 2026 Section 21(1) Request"
