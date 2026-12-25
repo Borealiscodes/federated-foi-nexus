@@ -9,7 +9,7 @@
 Borealis Serenity Hedling (Legal Name per 25 September 2025 Deed Poll; Formerly Jeremy Michael Lawson, DOB: 29 March 1991)  
 Pronouns: They / Them  
 Address: Travelodge Plus, 44 Townsend Street, Room 120, Dublin 2, Ireland  
-Email: `Borealis.serenity.hedling@hotmail.com` / `borealis.appeals@gmail.com`  
+Email: `Borealis.serenity.hedling@hotmail.com` 
 Telephone: `+1-959-999-8957`  
 
 **Date:** 25 December 2026  
