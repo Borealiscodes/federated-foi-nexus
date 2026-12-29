@@ -1,0 +1,52 @@
+slug: md-crisis-transport-cc-dc-013-probe-2026-12
+jurisdiction: US-MD
+authorities:
+  - "Maryland Behavioral Health Advisory Council (BHAC)"
+  - "Maryland Commission on Suicide Prevention / Office of Suicide Prevention"
+  - "Governor's Office of Crime Prevention and Policy (GOCPP)"
+  - "Office of the Attorney General of Maryland - Civil Rights Division"
+ngo_partners:
+  - "Disability Rights Maryland (DRM)"
+  - "ACLU of Maryland"
+  - "Public Justice Center (PJC)"
+  - "NAMI Maryland & NAMI Anne Arundel County"
+endpoints:
+  - "behavioralhealth.advisorycouncil@maryland.gov"
+  - "betsy.doud@maryland.gov"
+  - "dlinfo_goccp@maryland.gov"
+  - "civilrights@oag.state.md.us"
+  - "Feedback@DisabilityRightsMD.org"
+  - "aclu@aclu-md.org"
+  - "info@publicjustice.org"
+  - "info@namimd.org"
+  - "ed@namimd.org"
+  - "info@namiaac.org"
+standing: "open_standing_and_person_in_interest"
+statutes:
+  - "Maryland Public Information Act (MPIA), Md. Code, Gen. Prov. §§ 4-101 et seq., 4-202, 4-203, 4-206(e), 4-351"
+  - "Md. Code, Health-General §§ 10-622(b)(1)(ii), 10-623, 10-624, 10-629 (HB 860 - Arnaud and Magruder Memorial Act)"
+  - "Md. Code, State Government § 6-601 et seq. (OAG Civil Rights Division Pattern-or-Practice Authority)"
+  - "Americans with Disabilities Act (ADA) Title II, 42 U.S.C. § 12132; 28 C.F.R. § 35.160"
+  - "UN Convention Against Torture (UNCAT) Arts. 12-14 & UNCRPD Art. 13"
+  - "UN Istanbul Protocol (2022 Edition, ¶¶ 185-210, 290-315)"
+linked_references:
+  - "MDTA PIA IQ # 897006"
+  - "MDTA Agency Ref. C24B000901 (Form CC-DC-013)"
+  - "UK FCDO SAR Ref. DPR2026/08634"
+  - "Hartford Superior Court Docket No. CV24-5082046"
+oversight_ccs:
+  - "pia.ombuds@oag.state.md.us"
+  - "hrc-sr-torture@un.org"
+  - "hrc-sr-disability@un.org"
+  - "hrc-sr-truth@un.org"
+attachments_count: 3
+statutory_deadlines:
+  acknowledgment_working_days: 10
+  acknowledgment_due: "2027-01-13"
+  production_calendar_days: 30
+  production_due: "2027-01-28"
+tracks:
+  - "Track 1: BHAC, Suicide Prevention Commission & GOCPP Reports/Minutes on Peace-Officer Form CC-DC-013 & Crisis Transport (2022-2026)"
+  - "Track 2: HB 860 (2026) Implementation Directives & MDTA/State Police Crisis-Intervention Protocols"
+  - "Track 3: OAG Civil Rights Division ADA Title II & Coercive Behavioral Health Restraint Guidance"
+  - "Track 4: Maryland NGO Policy & Research Cooperation on Punitive Psychiatry, Transnational Repression & Record Barriers"
